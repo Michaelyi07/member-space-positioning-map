@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1195" viewBox="0 0 1560 1195" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">
+  <defs>
+    <style>
+      .box { fill: #ffffff; stroke: #d4d4d8; rx: 10; }
+      .boxtitle { font-size: 17px; font-weight: 700; fill: #18181b; }
+      .field { font-size: 14px; fill: #3f3f46; }
+      .fname { font-weight: 700; fill: #18181b; }
+      .leader { fill: none; stroke-dasharray: 4 3; stroke-width: 1.4; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1560" height="1195" fill="#fafafa"/>
+  <text x="60" y="46" font-size="26" font-weight="800" fill="#111114">同类空间与社群定位对比图</text>
+  <text x="60" y="76" font-size="15" fill="#52525b">五类公开可见模式 ×「资源连接深度」「空间服务深度」双维度（序数刻度：低、中、高）；类型级公开资料整理，全部为定性判断与虚构示意，不含真实品牌与客户信息</text>
+
+  <!-- ============ plot area ============ -->
+  <rect x="120" y="120" width="800" height="800" fill="#ffffff" stroke="#a1a1aa" stroke-width="1.5"/>
+  <line x1="520" y1="120" x2="520" y2="920" stroke="#e4e4e7" stroke-dasharray="5 5"/>
+  <line x1="120" y1="520" x2="920" y2="520" stroke="#e4e4e7" stroke-dasharray="5 5"/>
+  <text x="528" y="140" font-size="12" fill="#a1a1aa">中</text>
+  <text x="528" y="540" font-size="12" fill="#a1a1aa">中</text>
+
+  <!-- axis ticks -->
+  <text x="120" y="948" font-size="14" fill="#52525b" text-anchor="middle">低</text>
+  <text x="520" y="948" font-size="14" fill="#52525b" text-anchor="middle">中</text>
+  <text x="920" y="948" font-size="14" fill="#52525b" text-anchor="middle">高</text>
+  <text x="104" y="125" font-size="14" fill="#52525b" text-anchor="end">高</text>
+  <text x="104" y="525" font-size="14" fill="#52525b" text-anchor="end">中</text>
+  <text x="104" y="922" font-size="14" fill="#52525b" text-anchor="end">低</text>
+  <text x="520" y="982" font-size="17" font-weight="700" fill="#18181b" text-anchor="middle">资源连接深度（低 → 高）</text>
+  <text x="72" y="520" font-size="17" font-weight="700" fill="#18181b" text-anchor="middle" transform="rotate(-90 72 520)">空间服务深度（低 → 高）</text>
+
+  <!-- ============ type points ============ -->
+  <!-- 联合办公 (0.50, 0.80) -->
+  <line class="leader" x1="530" y1="272" x2="955" y2="210" stroke="#2563eb"/>
+  <circle cx="520" cy="280" r="10" fill="#2563eb"/>
+  <text x="500" y="256" font-size="15" font-weight="700" fill="#2563eb" text-anchor="end">联合办公</text>
+
+  <!-- 创业孵化器 (0.72, 0.62) -->
+  <line class="leader" x1="706" y1="416" x2="955" y2="404" stroke="#0d9488"/>
+  <circle cx="696" cy="424" r="10" fill="#0d9488"/>
+  <text x="682" y="452" font-size="15" font-weight="700" fill="#0d9488" text-anchor="end">创业孵化器</text>
+
+  <!-- 产业园区 (0.88, 0.45) -->
+  <line class="leader" x1="834" y1="552" x2="955" y2="598" stroke="#b45309"/>
+  <circle cx="824" cy="560" r="10" fill="#b45309"/>
+  <text x="806" y="588" font-size="15" font-weight="700" fill="#b45309" text-anchor="end">产业园区</text>
+
+  <!-- 商会与俱乐部 (0.55, 0.35) -->
+  <line class="leader" x1="570" y1="648" x2="955" y2="798" stroke="#7c3aed"/>
+  <circle cx="560" cy="640" r="10" fill="#7c3aed"/>
+  <text x="546" y="668" font-size="15" font-weight="700" fill="#7c3aed" text-anchor="end">商会与俱乐部</text>
+
+  <!-- 知识社群 (0.25, 0.15) -->
+  <line class="leader" x1="330" y1="792" x2="955" y2="996" stroke="#be185d"/>
+  <circle cx="320" cy="800" r="10" fill="#be185d"/>
+  <text x="340" y="830" font-size="15" font-weight="700" fill="#be185d">知识社群</text>
+
+  <!-- target 会员空间平台 (0.92, 0.93) -->
+  <circle cx="856" cy="176" r="26" fill="none" stroke="#dc2626" stroke-dasharray="6 4" stroke-width="1.6"/>
+  <rect x="844" y="164" width="24" height="24" fill="#dc2626" transform="rotate(45 856 176)"/>
+  <text x="820" y="140" font-size="16" font-weight="800" fill="#dc2626" text-anchor="end">会员空间平台（目标位置）</text>
+  <text x="886" y="172" font-size="13" fill="#dc2626">(高, 高)</text>
+
+  <!-- ============ annotation boxes (right column, 按点位纵向顺序) ============ -->
+  <!-- 1 联合办公 -->
+  <rect class="box" x="955" y="118" width="585" height="184" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+  <circle cx="980" cy="144" r="7" fill="#2563eb"/>
+  <text class="boxtitle" x="996" y="150">联合办公</text>
+  <text class="field" x="978" y="176"><tspan class="fname">主要价值：</tspan>灵活租期与开放办公氛围，利于跨企业交流</text>
+  <text class="field" x="978" y="198"><tspan class="fname">收费逻辑：</tspan>工位与工卡月租为主，配套服务按需另计</text>
+  <text class="field" x="978" y="220"><tspan class="fname">会员粘性来源：</tspan>租约便利与社群活动，随租约可迁移</text>
+  <text class="field" x="978" y="242"><tspan class="fname">局限：</tspan>资源连接以社交偶遇为主，缺产业撮合与沉淀</text>
+  <text class="field" x="978" y="266" fill="#71717a" font-size="12">依据：S3（用户认知联合办公优势的调研数据）</text>
+  <text class="field" x="978" y="286" fill="#71717a" font-size="12">坐标：(资源连接 中, 空间服务 高)</text>
+
+  <!-- 2 创业孵化器 -->
+  <rect class="box" x="955" y="312" width="585" height="184" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+  <circle cx="980" cy="338" r="7" fill="#0d9488"/>
+  <text class="boxtitle" x="996" y="344">创业孵化器</text>
+  <text class="field" x="978" y="370"><tspan class="fname">主要价值：</tspan>场地、共享设施、投融资对接、创业辅导与资源对接</text>
+  <text class="field" x="978" y="392"><tspan class="fname">收费逻辑：</tspan>租金优惠换服务收益，辅以孵化服务费与补贴</text>
+  <text class="field" x="978" y="414"><tspan class="fname">会员粘性来源：</tspan>成长阶段深度绑定（孵化时限内）</text>
+  <text class="field" x="978" y="436"><tspan class="fname">局限：</tspan>面向早期科技企业，会员面窄，毕业关系延续弱</text>
+  <text class="field" x="978" y="456" fill="#71717a" font-size="12">依据：S1（科技企业孵化器的主要功能与服务构成）</text>
+  <text class="field" x="978" y="474" fill="#71717a" font-size="12">坐标：(资源连接 中到高, 空间服务 中到高)</text>
+  <text class="field" x="978" y="492" fill="#71717a" font-size="12">权衡：服务密度高但会员覆盖面窄，跨档取区间，不单档强归</text>
+
+  <!-- 3 产业园区 -->
+  <rect class="box" x="955" y="506" width="585" height="184" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+  <circle cx="980" cy="532" r="7" fill="#b45309"/>
+  <text class="boxtitle" x="996" y="538">产业园区</text>
+  <text class="field" x="978" y="564"><tspan class="fname">主要价值：</tspan>产业集聚与政策承接，生产性服务业集聚平台</text>
+  <text class="field" x="978" y="586"><tspan class="fname">收费逻辑：</tspan>土地厂房楼宇租售与园区服务费，补贴驱动</text>
+  <text class="field" x="978" y="608"><tspan class="fname">会员粘性来源：</tspan>产业链配套与政策绑定，迁移成本高</text>
+  <text class="field" x="978" y="630"><tspan class="fname">局限：</tspan>偏重载体与政务服务，缺会员日常运营触点</text>
+  <text class="field" x="978" y="654" fill="#71717a" font-size="12">依据：S2（开发区以产业发展为主的功能定位）</text>
+  <text class="field" x="978" y="674" fill="#71717a" font-size="12">坐标：(资源连接 高, 空间服务 中)</text>
+
+  <!-- 4 商会与俱乐部 -->
+  <rect class="box" x="955" y="700" width="585" height="196" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+  <circle cx="980" cy="726" r="7" fill="#7c3aed"/>
+  <text class="boxtitle" x="996" y="732">商会与俱乐部</text>
+  <text class="field" x="978" y="758"><tspan class="fname">主要价值：</tspan>会员网络与商务社交，行业自律与政企沟通</text>
+  <text class="field" x="978" y="780"><tspan class="fname">收费逻辑：</tspan>会费制为主，分级会籍，活动赞助补充</text>
+  <text class="field" x="978" y="802"><tspan class="fname">会员粘性来源：</tspan>身份认同与人脉网络</text>
+  <text class="field" x="978" y="824"><tspan class="fname">局限：</tspan>依赖秘书处人力撮合，无系统工具难规模化</text>
+  <text class="field" x="978" y="848" fill="#71717a" font-size="12">权衡（跨档说明）：资源连接与场地服务呈跨档分布——多数</text>
+  <text class="field" x="978" y="866" fill="#71717a" font-size="12">商会俱乐部重社交轻自有场地，空间仅作活动场景，故不单档强归</text>
+  <text class="field" x="978" y="886" fill="#71717a" font-size="12">依据：S5、S6（商会为会员制社会组织，登记管理与会员服务）</text>
+
+  <!-- 5 知识社群 -->
+  <rect class="box" x="955" y="906" width="585" height="184" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+  <circle cx="980" cy="932" r="7" fill="#be185d"/>
+  <text class="boxtitle" x="996" y="938">知识社群</text>
+  <text class="field" x="978" y="964"><tspan class="fname">主要价值：</tspan>优质内容获取与学习渠道，技能类需求集中</text>
+  <text class="field" x="978" y="986"><tspan class="fname">收费逻辑：</tspan>订阅会员、课程付费与活动报名，小额高频</text>
+  <text class="field" x="978" y="1008"><tspan class="fname">会员粘性来源：</tspan>持续内容供给与同侪认同，依赖更新节奏</text>
+  <text class="field" x="978" y="1030"><tspan class="fname">局限：</tspan>几乎不提供线下空间服务，产业资源落地弱</text>
+  <text class="field" x="978" y="1054" fill="#71717a" font-size="12">依据：S4（知识付费消费者规模与服务类型偏好数据）</text>
+  <text class="field" x="978" y="1074" fill="#71717a" font-size="12">坐标：(资源连接 低, 空间服务 低)</text>
+
+  <!-- ============ target justifications box ============ -->
+  <rect x="120" y="1000" width="800" height="160" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="140" y="1028" font-size="16" font-weight="800" fill="#dc2626">目标位置理由（4 条，锚定订单背景点名的平台机制，属订单背景推导）</text>
+  <text class="field" x="140" y="1058" font-size="14"><tspan font-weight="700" fill="#dc2626">① </tspan>会员数据中台与 CRM：资源对接有数据基础，</text>
+  <text class="field" x="162" y="1080" font-size="14">连接可检索、可追踪、可沉淀，区别于偶遇式撮合</text>
+  <text class="field" x="560" y="1058" font-size="14"><tspan font-weight="700" fill="#dc2626">② </tspan>知识库与 SOP 工作台：空间服务流程标准化，</text>
+  <text class="field" x="582" y="1080" font-size="14">支撑空间服务深度向高档演进</text>
+  <text class="field" x="140" y="1112" font-size="14"><tspan font-weight="700" fill="#dc2626">③ </tspan>资源对接与商机流转（线上发现与撮合）：线索到</text>
+  <text class="field" x="162" y="1134" font-size="14">成交全程管理，补齐无记录、无跟进的短板</text>
+  <text class="field" x="560" y="1112" font-size="14"><tspan font-weight="700" fill="#dc2626">④ </tspan>微信小程序会员端 + 线下空间：线上发现与</text>
+  <text class="field" x="582" y="1134" font-size="14">线下履约组合，形成高频服务触点</text>
+
+  <text x="60" y="1186" font-size="12" fill="#a1a1aa">注：本图为类型级定性定位示意，刻度为序数（低、中、高），非量化测算；来源编号 S1-S6 见 sources/sources.md（均含访问日期）。</text>
+</svg>

@@ -1,0 +1,9 @@
+# 本地工作留痕与提交脚本，不入公开仓库
+delivery_brief.md
+solution_text.txt
+precheck_bak/
+evidence/submit_*.py
+evidence/precheck_result_*.json
+evidence/waiter_result_*.json
+__pycache__/
+*.precheck_bak_*.docx

@@ -1,0 +1,102 @@
+{
+  "order_scope": "同类空间与社群的定位对比图：五类公开可见模式在「资源连接深度」与「空间服务深度」双维度上的定位，每类四字段说明，目标位置与理由",
+  "chart": {
+    "file_svg": "chart/positioning_chart.svg",
+    "file_png": "chart/positioning_chart.png",
+    "png_pixel_size": [3120, 2390],
+    "axis_x": "资源连接深度",
+    "axis_y": "空间服务深度",
+    "scale": "ordinal",
+    "scale_levels": ["低", "中", "高"]
+  },
+  "types": [
+    {
+      "name": "联合办公",
+      "position": {"x_label": "中", "y_label": "高"},
+      "primary_value": "灵活租期与开放办公氛围，利于跨企业交流与协作",
+      "pricing_logic": "工位与工卡月租为主，按位置与面积分档，配套服务按需另计",
+      "stickiness_source": "租约便利与社群活动，随租约可迁移，粘性中等",
+      "limitation": "资源连接以社交偶遇为主，缺少产业级撮合机制与对接数据沉淀",
+      "source_ids": ["S3"],
+      "brief_derived_fields": ["pricing_logic", "stickiness_source", "limitation"]
+    },
+    {
+      "name": "产业园区",
+      "position": {"x_label": "高", "y_label": "中"},
+      "primary_value": "产业集聚与政策承接，制造业、高新技术产业和生产性服务业集聚发展平台",
+      "pricing_logic": "土地厂房楼宇租售与园区服务费，招商与补贴政策驱动",
+      "stickiness_source": "产业链配套与政策绑定，迁移成本高",
+      "limitation": "偏重载体与政务服务，缺少会员日常运营触点与高频服务",
+      "source_ids": ["S2"],
+      "brief_derived_fields": ["pricing_logic", "stickiness_source", "limitation"]
+    },
+    {
+      "name": "商会与俱乐部",
+      "position": {"x_label": "中", "y_label": "低到中"},
+      "straddle_tradeoff": "资源连接与场地服务呈跨档分布：多数商会俱乐部重社交轻自有场地，空间仅作活动场景，不单档强归，取代表性区间并记录权衡",
+      "primary_value": "会员网络与商务社交，行业自律与政企沟通",
+      "pricing_logic": "会费制为主，分级会籍，活动赞助与资源对接服务费补充",
+      "stickiness_source": "身份认同与人脉网络",
+      "limitation": "依赖秘书处人力撮合，无系统工具支撑，难以规模化与留痕",
+      "source_ids": ["S5", "S6"],
+      "brief_derived_fields": ["pricing_logic", "stickiness_source", "limitation"]
+    },
+    {
+      "name": "创业孵化器",
+      "position": {"x_label": "中到高", "y_label": "中到高"},
+      "straddle_tradeoff": "资源连接与空间服务均落于中到高之间：服务密度高但会员覆盖面窄（面向早期科技企业），坐标取区间不单档强归",
+      "primary_value": "创业场地、共享设施、技术服务、咨询、投融资对接、创业辅导与资源对接，降低创业成本提高存活率",
+      "pricing_logic": "租金优惠换深度服务，收入含孵化服务费、政府补贴与投资股权收益",
+      "stickiness_source": "成长阶段深度绑定（在孵时限原则上不超过 48 个月）",
+      "limitation": "面向早期科技企业会员面窄，毕业后关系延续弱",
+      "source_ids": ["S1"],
+      "brief_derived_fields": ["pricing_logic", "stickiness_source", "limitation"]
+    },
+    {
+      "name": "知识社群",
+      "position": {"x_label": "低", "y_label": "低"},
+      "primary_value": "优质内容获取与学习渠道，技能培训类内容偏好占比 40.44%",
+      "pricing_logic": "订阅会员、单课程付费与活动报名，小额高频",
+      "stickiness_source": "持续内容供给与同侪认同，依赖内容更新节奏",
+      "limitation": "几乎不提供线下空间服务，产业资源落地撮合能力弱",
+      "source_ids": ["S4"],
+      "brief_derived_fields": ["pricing_logic", "stickiness_source", "limitation"]
+    }
+  ],
+  "target": {
+    "name": "会员空间平台",
+    "position": {"x_label": "高", "y_label": "高"},
+    "justifications": [
+      {
+        "text": "会员数据中台与 CRM：企业主数据与关系管理为资源对接提供数据基础，使产业资源连接可检索、可追踪、可沉淀，区别于偶遇式社交与人力撮合",
+        "basis": "订单背景推导（锚定订单背景点名的会员数据中台与 CRM 机制）"
+      },
+      {
+        "text": "知识库与 SOP 工作台：把空间服务流程沉淀为可复用标准，支撑空间服务深度向高档演进",
+        "basis": "订单背景推导（锚定订单背景点名的知识库与 SOP 工作台机制）"
+      },
+      {
+        "text": "资源对接与商机流转（线上发现与撮合）：提供从线索到成交的过程管理，补齐偶遇式撮合无记录、无跟进的短板",
+        "basis": "订单背景推导（锚定订单背景点名的资源对接与商机流转机制）"
+      },
+      {
+        "text": "微信小程序会员端与线下空间组合：线上发现与线下履约，形成高频服务触点",
+        "basis": "订单背景推导（锚定订单背景点名的微信小程序会员端与线下空间组合机制）"
+      }
+    ]
+  },
+  "sources": [
+    {"source_id": "S1", "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2018/201812/t20181229_144404.html", "access_date": "2026-12-06", "claim": "孵化器主要功能与服务构成、在孵时限条款"},
+    {"source_id": "S2", "url": "https://www.ndrc.gov.cn/xwdt/xwfb/201803/t20180302_954221.html", "access_date": "2026-12-06", "claim": "开发区以产业发展为主的功能定位"},
+    {"source_id": "S3", "url": "https://www.iimedia.cn/103762.html", "access_date": "2026-12-06", "claim": "联合办公用户优势认知调研数据（45.64%/44.25%/35.19%）"},
+    {"source_id": "S4", "url": "https://report.iimedia.cn/repo156-0/46645.html", "access_date": "2026-12-06", "claim": "知识付费消费者规模 6.1 亿人与技能培训类偏好 40.44%"},
+    {"source_id": "S5", "url": "https://www.acfic.org.cn/", "access_date": "2026-12-06", "claim": "商会体系存在公开的官方组织门户（组织形态类型级佐证）"},
+    {"source_id": "S6", "url": "https://chinanpo.mca.gov.cn/", "access_date": "2026-12-06", "claim": "商会俱乐部等社会组织可查询登记信息（登记管理制度类型级佐证）"}
+  ],
+  "counts": {
+    "point_count": 5,
+    "notes_per_point": 4,
+    "target_justifications": 4,
+    "unique_source_urls": 6
+  }
+}
